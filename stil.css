@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+:root{color:#202d28;background:#f7f4ed;font-family:"Source Sans 3",system-ui,sans-serif}
+body{margin:0}
+.bar,#sammlung,.inner{width:min(1160px,90%);margin:auto}
+header{background:#faf8f1;border-bottom:1px solid #d5d4c8}
+.bar{display:flex;align-items:center;gap:1.2rem;padding:1rem 0}
+.bar strong{font:bold 1.65rem Georgia,serif}
+.bar span{border-left:1px solid #aaa99c;padding-left:1.2rem;font-size:.88rem}
+.hero{background:linear-gradient(90deg,rgba(16,30,26,.97),rgba(16,30,26,.82) 37%,rgba(16,30,26,.12) 85%),url('bilder/stadt.webp') center 43%/cover;color:#fffaf0}
+.inner{padding:clamp(3rem,6vw,6rem) 0}
+h1,h2,h3{font-family:Georgia,serif;margin:0;font-weight:normal}
+h1{font-size:clamp(3.2rem,7vw,6.6rem);letter-spacing:-.05em;line-height:.98}
+h1 em{color:#f3ca86}
+.hero p{max-width:29rem;line-height:1.6;text-shadow:0 1px 5px #14261d}
+.explore{display:inline-block;margin-top:.6rem;background:#f4d398;color:#24342b;text-decoration:none;padding:.75rem 1rem;font-weight:650}
+#sammlung{padding:3rem 0 5rem}
+h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.2rem 0}
+[hidden]{display:none!important}
+button{border:1px solid #aaaea1;border-radius:22px;padding:.55rem .95rem;font:inherit;color:inherit;background:transparent;cursor:pointer}
+button[aria-pressed=true]{background:#263b32;color:white;border-color:#263b32}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.4rem;margin-top:1.6rem}
+article{background:#fffdf7;border:1px solid #d4d4c7}
+article a{height:100%;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+article img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.info{padding:1.15rem;display:flex;flex-direction:column;flex:1}
+small{font-size:.8rem;color:#5a6459}
+h3{font-size:1.65rem;margin:.5rem 0 .25rem}
+.info p{margin:0 0 1.2rem;line-height:1.5;color:#48554b}
+.play{margin-top:auto;border-top:1px solid #deded1;padding-top:.8rem;font-weight:600;display:flex;justify-content:space-between}
+article a:hover .play{text-decoration:underline}
+:focus-visible{outline:3px solid #a34916;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:600px){.hero{background-image:linear-gradient(90deg,#12221def,#12221d9e),url('bilder/stadt.webp')}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}article{transition:transform .18s}article:hover{transform:translateY(-3px)}}
